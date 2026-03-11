@@ -20,13 +20,8 @@ repositories {
 }
 
 dependencies {
-    // Fabric
-    minecraft(libs.minecraft)
-    mappings(variantOf(libs.yarn) { classifier("v2") })
-    modImplementation(libs.fabric.loader)
-
-    // Meteor
-    modImplementation(libs.meteor.client)
+    modImplementation("meteordevelopment:meteor-client:1.21.11) // Latest for 1.21.x
+    modImplementation("meteordevelopment:baritone:1.21.11") // Or latest from Meteor's site
 }
 
 tasks {
